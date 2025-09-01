@@ -1,0 +1,1 @@
+synth_ice40 -json "/home/jay/dev/NeedleInAJayStack/serial-alchitry-cu/build/alchitry.json" -top alchitry_top
